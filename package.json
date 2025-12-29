@@ -1,0 +1,40 @@
+{
+  "name": "lovable-sanity-starter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lovable + Sanity CMS starter template for agency handoffs",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "vercel dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "setup": "node scripts/setup.mjs",
+    "cms:dev": "npm run dev --prefix cms",
+    "cms:deploy": "npm run deploy --prefix cms",
+    "sync:datasets": "node scripts/copy-prod-to-preview.mjs"
+  },
+  "dependencies": {
+    "@portabletext/react": "^3.1.0",
+    "@sanity/client": "^6.21.0",
+    "@sanity/image-url": "^1.0.2",
+    "@tanstack/react-query": "^5.56.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.400.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "sonner": "^1.5.0",
+    "tailwind-merge": "^2.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react-swc": "^3.7.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.5.0",
+    "vite": "^6.4.1"
+  }
+}
